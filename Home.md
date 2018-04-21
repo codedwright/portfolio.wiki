@@ -6,7 +6,7 @@ Joseph Wright's Portfolio
 Table Of Contents
 =================
 
-- [Setup](/Setup)
-- [Automated Tasks](/Automated-Tasks)
-- [Storyboard](/Storyboard)
-- [Database Topology](/Topology)
+- [Setup](./Setup)
+- [Automated Tasks](./Automated-Tasks)
+- [Storyboard](./Storyboard)
+- [Database Topology](./Database-Topology)
